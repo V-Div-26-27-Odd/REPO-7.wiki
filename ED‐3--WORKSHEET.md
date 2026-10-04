@@ -120,16 +120,24 @@
 <p>The following sketches illustrate the four alternative concepts considered during concept generation.</p>
 
 <h3>Concept 1</h3>
-<p><em>[Insert Concept 1 – Servo Motor-Based Calendar Sketch]</em></p>
+<p><em>
+<img width="1066" height="768" alt="image" src="https://github.com/user-attachments/assets/f52925da-d607-4b51-b30d-5cb29e8de12d" />
+</em></p>
 
 <h3>Concept 2</h3>
-<p><em>[Insert Concept 2 – Stepper Motor-Based Calendar Sketch]</em></p>
+<p><em>
+<img width="1074" height="754" alt="WhatsApp Image 2026-10-04 at 11 22 13 PM" src="https://github.com/user-attachments/assets/ff38fbdb-60a3-473b-97bb-083706378fad" />
+</em></p>
 
 <h3>Concept 3</h3>
-<p><em>[Insert Concept 3 – DC Gear Motor and Solar-Powered Calendar Sketch]</em></p>
+<p><em>
+<img width="1600" height="1200" alt="WhatsApp Image 2026-10-04 at 11 22 53 PM" src="https://github.com/user-attachments/assets/51943787-8aa3-4081-9aef-cd7c94deccd9" />
+</em></p>
 
 <h3>Concept 4</h3>
-<p><em>[Insert Concept 4 – Solenoid-Based Calendar Sketch]</em></p>
+<p><em>
+<img width="1600" height="1200" alt="WhatsApp Image 2026-10-04 at 11 19 53 PM" src="https://github.com/user-attachments/assets/9e7f7fda-12fd-420b-b00a-3482e6cd9c76" />
+</em></p>
 
 <hr>
 
