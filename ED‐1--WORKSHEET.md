@@ -1,7 +1,7 @@
 <html>
 <body>
 <!--StartFragment--><html><head></head><body><h1><span>ED1 – NEED IDENTIFICATION AND PROBLEM DEFINITION</span></h1><h2><span>1. Introduction</span></h2><p><span>The Engineering Exploration project focuses on designing and developing a mechatronic perpetual calendar. The proposed system aims to provide automatic date updating using electronic components, programming and a mechanical display mechanism.</span></p><h2><span>2. User Needs – Questions and Answers</span></h2>
-## 2. User Needs – Questions and Answers
+
 
 **Q1. What is the main purpose of the product?**  
 **Answer:** To display the correct day, date, month and year automatically.
