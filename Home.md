@@ -4,7 +4,9 @@
 
 **Team Number:** 07  
 **Department:** VLSI
+
 **Institution:** KLE TECHNOLOGICAL UNIVERSITY 
+
 **Academic Year:** 2026–2027
 
 ---
