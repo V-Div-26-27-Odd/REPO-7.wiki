@@ -67,7 +67,9 @@
 
 <p><strong>Insert the original morphological chart image below.</strong> Ensure that all component photographs and their labels are visible.</p>
 
-<p><em>[Insert Morphological Chart Image Here]</em></p>
+<p><em>
+<img width="821" height="655" alt="Screenshot 2026-10-04 222335" src="https://github.com/user-attachments/assets/10982b3f-4786-4d1b-be85-955e24fd8520" />
+</em></p>
 
 <hr>
 
