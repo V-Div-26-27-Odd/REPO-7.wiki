@@ -154,7 +154,9 @@
 
 <p><strong>Insert the digitally created functional tree diagram below.</strong></p>
 
-<p><em>[Insert Updated Functional Tree Image Here]</em></p>
+<p><em>
+<img width="832" height="437" alt="Screenshot 2026-10-04 222431" src="https://github.com/user-attachments/assets/c510fa30-2f50-45c9-9591-ccacbe2178f3" />
+</em></p>
 
 <hr>
 
