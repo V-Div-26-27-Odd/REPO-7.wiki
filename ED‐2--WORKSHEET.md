@@ -65,7 +65,7 @@
 
 <h3>Table 2: Morphological Chart</h3>
 
-<p><strong>Insert the original morphological chart image below.</strong> Ensure that all component photographs and their labels are visible.</p>
+<p><strong></strong> Ensure that all component photographs and their labels are visible.</p>
 
 <p><em>
 <img width="1404" height="1120" alt="image" src="https://github.com/user-attachments/assets/b71b474c-ccc6-4e40-b6de-8c8b18ba086f" />
