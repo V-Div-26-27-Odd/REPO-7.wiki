@@ -2,12 +2,12 @@
 # TEAM 07 – PROJECT PAGES
 
 - [Home](Home)
-- [Team Details](TEAM-DETAILS)
+- [Team Details](Team-Details)
 - [Existing Products in the Market](EXISTING-PRODUCTS-IN-THE-MARKET)
 
 ---
 
-### ENGINEERING DESIGN WORKSHEETS
+## ENGINEERING DESIGN WORKSHEETS
 
 - [00 ED Worksheet](00-ED-Worksheet)
 - [ED-1 Worksheet](ED-1-WORKSHEET)
