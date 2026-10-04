@@ -106,25 +106,23 @@
 <h3>4.2 Concept 1</h3>
 <p><strong>Selected components:</strong> DS1307, ESP32, servo motor, Li-ion battery, Micro USB charging, date wheel and push buttons.</p>
 <p><em>
-<img width="1066" height="768" alt="image" src="https://github.com/user-attachments/assets/d01b96cf-7111-4c41-ae45-502ce7f163d2" />
-</em></p>
+</p>
 
 <h3>4.3 Concept 2</h3>
 <p><strong>Selected components:</strong> DS3231, Arduino Uno, stepper motor, lithium-ion battery, USB-C charging with TP4056, LCD and rotary encoder.</p>
 <p><em>
-<img width="1074" height="754" alt="image" src="https://github.com/user-attachments/assets/9fe8d349-cbe0-481a-9576-2f921a8a481e" />
-</em></p>
+</p>
 
 <h3>4.4 Concept 3</h3>
 <p><strong>Selected components:</strong> Software RTC, Raspberry Pi Pico, DC gear motor, power bank, solar panel, OLED and touch sensor.</p>
 <p><em>
-<img width="1600" height="1200" alt="WhatsApp Image 2026-10-04 at 11 19 54 PM" src="https://github.com/user-attachments/assets/1810cbc4-cd9b-4d86-b1c0-60c0525fd5aa" />
+
 </em></p>
 
 <h3>4.5 Concept 4</h3>
 <p><strong>Selected components:</strong> Cloud RTC, Raspberry Pi, solenoid actuator, USB supply, external charger, TFT display and joystick.</p>
 <p><em>
-<img width="1600" height="1200" alt="WhatsApp Image 2026-10-04 at 11 19 53 PM" src="https://github.com/user-attachments/assets/2cb919d3-819b-4cbb-a860-ed8bd3745605" />
+
 </em></p>
 
 <p><strong>Note:</strong> Each team member should contribute one unique concept design. The sketches should clearly show the physical arrangement and working mechanism.</p>
