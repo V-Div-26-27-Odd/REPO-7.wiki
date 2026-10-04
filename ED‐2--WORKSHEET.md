@@ -105,11 +105,15 @@
 
 <h3>4.2 Concept 1</h3>
 <p><strong>Selected components:</strong> DS1307, ESP32, servo motor, Li-ion battery, Micro USB charging, date wheel and push buttons.</p>
-<p><em>[Insert Concept 1 labelled 2D sketch here]</em></p>
+<p><em>
+<img width="1100" height="1600" alt="image" src="https://github.com/user-attachments/assets/a98bb4bf-6298-4c71-82a1-7b7e9e453f5c" />
+</em></p>
 
 <h3>4.3 Concept 2</h3>
 <p><strong>Selected components:</strong> DS3231, Arduino Uno, stepper motor, lithium-ion battery, USB-C charging with TP4056, LCD and rotary encoder.</p>
-<p><em>[Insert Concept 2 labelled 2D sketch here]</em></p>
+<p><em>
+<img width="1108" height="1598" alt="image" src="https://github.com/user-attachments/assets/821bb66f-391d-4729-8683-d7111b6e8ac2" />
+</em></p>
 
 <h3>4.4 Concept 3</h3>
 <p><strong>Selected components:</strong> Software RTC, Raspberry Pi Pico, DC gear motor, power bank, solar panel, OLED and touch sensor.</p>
