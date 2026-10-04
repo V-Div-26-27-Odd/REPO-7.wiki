@@ -1,0 +1,24 @@
+<html>
+<body>
+<!--StartFragment--><html><head></head><body><h1><span>ED2 – Functional Analysis and Concept Generation</span></h1><h2><span>1. Introduction</span></h2><p><span>ED2 focuses on identifying the functions required for the development of the Mechatronic Perpetual Calendar and exploring different methods and components that can perform these functions.</span></p><p><span>The activity includes identifying functions from the user and designer perspectives, preparing a morphological chart, developing different concept designs and creating a functional tree.</span></p><h2><span>2. Activity 1 – Functions from User and Designer Perspectives</span></h2><p><span>This activity identifies the requirements of the user and translates them into technical functions that can be implemented by the designer.</span></p><p><span>The user-perspective functions describe what the user expects from the product, while the designer-perspective functions describe how the product will fulfil those expectations.</span></p><p><strong><span>Table 1: User and Designer Perspective Functions</span></strong></p>
+Sl. No. | Functions from User Perspective | Functions from Designer Perspective
+-- | -- | --
+1 | View day | Receive day
+2 | View date | Receive date
+3 | View month and year | Receive month and year
+4 | View time | Receive time
+5 | Set date and time | Receive date and time
+6 | Select a year | Receive year
+7 | Navigate the calendar | Move between dates, months and years
+8 | Provide mechanical mechanism | Produce physical movement
+9 | Receive automatic updates | Provide information about festivals
+10 | Interact with the device | Use simple buttons for control
+11 | Check battery status | Manage battery power
+12 | Receive alerts | Generate reminder or alarm notifications
+13 | View additional information | Display optional information such as temperature and weather
+14 | Use it without yearly replacement | Continue with the same calendar every year
+15 | Carry/use it conveniently | Operate the calendar as a portable device
+
+<h2><span>3. Activity 2 – Morphological Chart</span></h2><p><span>A morphological chart is used to identify different possible methods, mechanisms and components for performing the functions of the product.</span></p><p><span>Four alternative means were considered for each major function. These alternatives help in developing different possible concepts for the Mechatronic Perpetual Calendar.</span></p><p><strong><span>The morphological chart includes the following functions:</span></strong></p><ul><li><p><span>Obtain date and time</span></p></li><li><p><span>Process date information</span></p></li><li><p><span>Control mechanical display</span></p></li><li><p><span>Power supply</span></p></li><li><p><span>Charging methods</span></p></li><li><p><span>Display day, month and year</span></p></li><li><p><span>User input</span></p></li><li><p><span>Enclosure</span></p></li></ul><p><em><span>Insert the completed morphological chart here, including all component photographs.</span></em></p><h2><span>4. Activity 3 – Concept Design</span></h2><p><span>Four alternative concepts were developed by selecting different combinations of components and mechanisms from the morphological chart.</span></p><p><span>Each concept represents a possible solution for the Mechatronic Perpetual Calendar.</span></p><p><em><span>Insert the concept selection/comparison table here.</span></em></p><h3><span>Concept 1</span></h3><p><em><span>Insert Concept 1 – labelled 2D sketch here.</span></em></p><h3><span>Concept 2</span></h3><p><em><span>Insert Concept 2 – labelled 2D sketch here.</span></em></p><h3><span>Concept 3</span></h3><p><em><span>Insert Concept 3 – labelled 2D sketch here.</span></em></p><h3><span>Concept 4</span></h3><p><em><span>Insert Concept 4 – labelled 2D sketch here.</span></em></p><h2><span>5. Activity 4 – Functional Tree</span></h2><p><span>A functional tree represents the main function of the product and divides it into smaller functions and sub-functions.</span></p><p><span>The functional tree helps understand how the different functions contribute to the overall operation of the Mechatronic Perpetual Calendar.</span></p><p><em><span>Insert the digitally created functional tree diagram here.</span></em></p><h2><span>6. Conclusion</span></h2><p><span>ED2 helped identify the user requirements, translate them into technical functions and explore alternative components and mechanisms. The morphological chart and concept designs provide a foundation for selecting a suitable design for the Mechatronic Perpetual Calendar.</span></p></body></html><!--EndFragment-->
+</body>
+</html>
