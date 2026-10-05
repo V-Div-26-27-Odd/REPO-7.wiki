@@ -40,7 +40,7 @@
       <td><a href="https://github.com/ADITYARK012">@ADITYARK012</a></td>
       <td><a href="mailto:01fe26bev012@kletech.ac.in">01fe26bev012@kletech.ac.in</a></td>
     </tr>
- <td>2</td>
+ <td>5</td>
       <td>SHREYA ANGADI</td>
       <td>2260</td>
       <td><a href="https://github.com/">@
