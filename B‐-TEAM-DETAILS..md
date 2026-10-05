@@ -41,10 +41,11 @@
       <td><a href="mailto:01fe26bev012@kletech.ac.in">01fe26bev012@kletech.ac.in</a></td>
     </tr>
  <td>2</td>
-      <td>Tanisha</td>
-      <td>2209</td>
-      <td><a href="https://github.com/tanishaShirodkar009">@tanishaShirodkar009</a></td>
-      <td><a href="mailto:01fe26bev009@kletech.ac.in">01fe26bev009@kletech.ac.in</a></td>
+      <td>SHREYA ANGADI</td>
+      <td>2260</td>
+      <td><a href="https://github.com/">@
+</a></td>
+      <td><a href="mailto:01fe26bev009@kletech.ac.in">01fe26bev060@kletech.ac.in</a></td>
     </tr>
     <tr>
   </tbody>
