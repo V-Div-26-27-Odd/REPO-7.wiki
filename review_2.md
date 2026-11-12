@@ -81,7 +81,49 @@
 ## 6.FLOWCHART
 
 
-<img width="3024" height="4032" alt="image" src="https://github.com/user-attachments/assets/cf133e4e-cc06-4f15-bf6f-4677b44c381b" />
+flowchart TD
+    A([START]) --> B[Power ON from battery]
+    B --> C[Initialize ESP32, TFT, RTC and stepper motor]
+    C --> D{RTC working?}
+
+    D -- NO --> E[Display RTC error]
+    E --> C
+
+    D -- YES --> F[Read date and time from DS3231]
+    F --> G[Calculate day, month and year<br/>Check month length and leap year]
+    G --> H[Determine required date-wheel position]
+    H --> I[Command date-wheel indexing mechanism]
+    I --> J[Display date and time on TFT]
+
+    J --> K{Button pressed?}
+    K -- NO --> J
+    K -- YES --> L{Which button?}
+
+    L -- UP --> M[Increment date]
+    L -- DOWN --> N[Decrement date]
+    L -- MODE / SELECT --> O[Enter setting mode]
+
+    M --> P[Validate date and handle month/year rollover]
+    N --> P
+    O --> Q[Select and confirm settings]
+    Q --> P
+
+    P --> R[Update RTC if date was changed]
+    R --> S[Move wheel to selected date position]
+    S --> T[Refresh TFT display]
+    T --> J
+
+    classDef startend fill:#c9f2d5,stroke:#245b3c,color:#111;
+    classDef process fill:#dcecff,stroke:#17365d,color:#111;
+    classDef decision fill:#fff0b3,stroke:#987500,color:#111;
+    classDef input fill:#e8dafa,stroke:#604080,color:#111;
+    classDef error fill:#ffdada,stroke:#a33,color:#111;
+
+    class A startend;
+    class B,C,F,G,H,I,J,P,Q,R,S,T process;
+    class D,K,L decision;
+    class M,N,O input;
+    class E error;
 
 
 ## 7. Design Notes
