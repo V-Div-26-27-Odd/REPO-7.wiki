@@ -78,9 +78,9 @@
 
 
 
-## 6.FLOWCHART
+## 5.FLOWCHART
 
-## 6. SYSTEM FLOWCHART
+
 <img width="1131" height="1600" alt="WhatsApp Image 2026-11-12 at 7 15 35 AM" src="https://github.com/user-attachments/assets/8b55ed18-a6a0-4bf7-b135-265111b3d13e" />
 
 
