@@ -80,7 +80,9 @@
 
 ## 6.FLOWCHART
 
+## 6. SYSTEM FLOWCHART
 
+```mermaid
 flowchart TD
     A([START]) --> B[Power ON from battery]
     B --> C[Initialize ESP32, TFT, RTC and stepper motor]
@@ -90,7 +92,7 @@ flowchart TD
     E --> C
 
     D -- YES --> F[Read date and time from DS3231]
-    F --> G[Calculate day, month and year<br/>Check month length and leap year]
+    F --> G[Calculate day, month and year]
     G --> H[Determine required date-wheel position]
     H --> I[Command date-wheel indexing mechanism]
     I --> J[Display date and time on TFT]
@@ -103,27 +105,18 @@ flowchart TD
     L -- DOWN --> N[Decrement date]
     L -- MODE / SELECT --> O[Enter setting mode]
 
-    M --> P[Validate date and handle month/year rollover]
+    M --> P[Validate date and month/year rollover]
     N --> P
     O --> Q[Select and confirm settings]
     Q --> P
 
-    P --> R[Update RTC if date was changed]
+    P --> R[Update RTC if date changed]
     R --> S[Move wheel to selected date position]
     S --> T[Refresh TFT display]
     T --> J
+```
 
-    classDef startend fill:#c9f2d5,stroke:#245b3c,color:#111;
-    classDef process fill:#dcecff,stroke:#17365d,color:#111;
-    classDef decision fill:#fff0b3,stroke:#987500,color:#111;
-    classDef input fill:#e8dafa,stroke:#604080,color:#111;
-    classDef error fill:#ffdada,stroke:#a33,color:#111;
 
-    class A startend;
-    class B,C,F,G,H,I,J,P,Q,R,S,T process;
-    class D,K,L decision;
-    class M,N,O input;
-    class E error;
 
 
 ## 7. Design Notes
