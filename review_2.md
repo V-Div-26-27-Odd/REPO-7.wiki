@@ -69,44 +69,20 @@
 
 ## 4. Drawing Requirements
 
-Every 2D sketch must include:
+1.OUTER STRUCTURE AND PANELS
+<img width="3694" height="2543" alt="image" src="https://github.com/user-attachments/assets/6aa3ce6b-9f71-4479-9d48-b72e74bbe368" />
+2.MECHANISM MOUNT 
+<img width="4032" height="3024" alt="GEAR " src="https://github.com/user-attachments/assets/6df66191-5283-4aa7-9740-b644f63ebacc" />
+3.FINAL PREVIEW WITH ALL PARTS 
+<img width="4032" height="3024" alt="WhatsApp Image 2026-11-12 at 9 43 48 AM (1)" src="https://github.com/user-attachments/assets/466e505b-9f52-4fa0-9454-7feb43066cad" />
 
-1. Part name and drawing number.
-2. Units in mm.
-3. Front, top and side views where required.
-4. Overall dimensions.
-5. Hole diameters and centre distances.
-6. Material and thickness.
-7. Quantity required.
-8. Manufacturing notes.
 
-## 5. Onshape Workflow
 
-1. Create a new Onshape document.
-2. Set units to millimetres.
-3. Create a separate Part Studio for each part.
-4. Start a sketch on the appropriate plane.
-5. Draw the geometry.
-6. Apply dimensions using the Dimension tool.
-7. Extrude parts where required.
-8. Create engineering drawings.
-9. Add dimensions and annotations.
-10. Export drawings as PDF.
-11. Upload the PDFs to this Wiki page.
+## 6.FLOWCHART
 
-## 6. Review 2 Checklist
 
-- [ ] All parts have dimensioned 2D sketches.
-- [ ] Component dimensions verified.
-- [ ] Outer body dimensions finalized.
-- [ ] Inner skeleton dimensions finalized.
-- [ ] Date wheel mechanism dimensioned.
-- [ ] Motor mounting bracket completed.
-- [ ] Electronics mounting positions finalized.
-- [ ] Onshape Part Studios completed.
-- [ ] Complete assembly checked.
-- [ ] Wiki drawings uploaded.
-- [ ] Dimensions reviewed by project guide.
+<img width="3024" height="4032" alt="image" src="https://github.com/user-attachments/assets/cf133e4e-cc06-4f15-bf6f-4677b44c381b" />
+
 
 ## 7. Design Notes
 
