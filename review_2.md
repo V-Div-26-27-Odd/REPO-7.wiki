@@ -9,17 +9,16 @@
 
 | Parameter | Dimension / Specification |
 |---|---|
-| Overall enclosure | 360 × 220 × 150 mm |
+| Overall enclosure | 180 × 120 × 80 mm |
 | Outer body | 3 mm clear acrylic |
 | Inner skeleton | 12 × 12 mm rails |
-| Date wheel | Ø110 × 3–4 mm |
+| Date wheel | 60mm × 3–4 mm |
 | Number of positions | 31 |
 | Angular spacing | 11.6129° |
 | Controller | ESP32 DevKit V1 |
 | Display | 2.4-inch ILI9341 TFT |
 | RTC | DS3231 |
 | Motor | 28BYJ-48 + ULN2003 |
-| Home sensor | Hall sensor + magnet |
 | Speaker | 50 mm |
 | Amplifier | PAM8403 |
 | Power | Rechargeable 5V power-bank module |
@@ -28,7 +27,8 @@
 
 | Drawing No. | Part Name | Dimensions |
 |---|---|---|
-| NIMO-DR-01 | Front Panel | 360 × 220 × 3 mm |
+| NIMO-DR-01 | Front Panel | 180 × 120 × 80 mm |
+
 | NIMO-DR-02 | Rear Panel | 360 × 220 × 3 mm |
 | NIMO-DR-03 | Side Panels | 150 × 220 × 3 mm |
 | NIMO-DR-04 | Top and Bottom Panels | 360 × 150 × 3 mm |
