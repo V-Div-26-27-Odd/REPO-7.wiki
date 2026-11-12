@@ -81,40 +81,7 @@
 ## 6.FLOWCHART
 
 ## 6. SYSTEM FLOWCHART
-
-```mermaid
-flowchart TD
-    A([START]) --> B[Power ON from battery]
-    B --> C[Initialize ESP32, TFT, RTC and stepper motor]
-    C --> D{RTC working?}
-
-    D -- NO --> E[Display RTC error]
-    E --> C
-
-    D -- YES --> F[Read date and time from DS3231]
-    F --> G[Calculate day, month and year]
-    G --> H[Determine required date-wheel position]
-    H --> I[Command date-wheel indexing mechanism]
-    I --> J[Display date and time on TFT]
-
-    J --> K{Button pressed?}
-    K -- NO --> J
-    K -- YES --> L{Which button?}
-
-    L -- UP --> M[Increment date]
-    L -- DOWN --> N[Decrement date]
-    L -- MODE / SELECT --> O[Enter setting mode]
-
-    M --> P[Validate date and month/year rollover]
-    N --> P
-    O --> Q[Select and confirm settings]
-    Q --> P
-
-    P --> R[Update RTC if date changed]
-    R --> S[Move wheel to selected date position]
-    S --> T[Refresh TFT display]
-    T --> J
-```
+<img width="1131" height="1600" alt="WhatsApp Image 2026-11-12 at 7 15 35 AM" src="https://github.com/user-attachments/assets/8b55ed18-a6a0-4bf7-b135-265111b3d13e" />
 
 
 
