@@ -1,4 +1,4 @@
-# NIMO Smart Perpetual Calendar – Review 2
+![alt](url)# NIMO Smart Perpetual Calendar – Review 2
 
 > **Team:** 07  
 > **Branch:** VLSI Electronics Engineering  
@@ -79,9 +79,8 @@
 
 
 ## 5.FLOWCHART
+<img width="1920" height="1080" alt="Screenshot 2026-11-15 213010" src="https://github.com/user-attachments/assets/adb6a538-d3dd-4852-9aa4-88b08311cdee" />
 
-
-<img width="1131" height="1600" alt="WhatsApp Image 2026-11-12 at 7 15 35 AM" src="https://github.com/user-attachments/assets/8b55ed18-a6a0-4bf7-b135-265111b3d13e" />
 
 
 
