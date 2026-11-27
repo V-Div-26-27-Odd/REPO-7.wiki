@@ -1,4 +1,4 @@
-![alt](url)# NIMO Smart Perpetual Calendar – Review 2
+# NIMO Smart Perpetual Calendar – Review 2
 
 > **Team:** 07  
 > **Branch:** VLSI Electronics Engineering  
