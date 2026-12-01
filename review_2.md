@@ -128,3 +128,13 @@ The calendar should retain basic timekeeping and date display when internet conn
 - Confirm the physical TFT, speaker, buttons, RTC, ESP32, and power-bank module cut-outs.
 
 > **Dimension update note:** The earlier page contained conflicting smaller enclosure and date-wheel dimensions. This revision uses the updated 360 × 220 mm front panel, 80 mm depth, and Ø180 mm date wheel described for the current model. Dimensions marked “verify” or “match actual component” should be measured before fabrication.
+
+## 8. image previews for the selected concept 
+1.front view with the wheels.
+<img width="882" height="1280" alt="WhatsApp Image 2026-11-28 at 11 22 19 PM (1)" src="https://github.com/user-attachments/assets/3ea09a9f-2a71-424e-a6f7-4f5f888d2ea8" />
+
+2.exploaded preview.
+<img width="1113" height="1600" alt="WhatsApp Image 2026-11-28 at 11 21 36 PM (1)" src="https://github.com/user-attachments/assets/a0aec617-48c9-4fe0-b6e2-259fb4d946df" />
+
+3.motor and gear allignment.
+<img width="964" height="1418" alt="WhatsApp Image 2026-11-28 at 11 20 19 PM" src="https://github.com/user-attachments/assets/a4db738d-ba6d-4c12-b427-661439e8fb6c" />
